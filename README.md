@@ -40,11 +40,17 @@ Backend developer passionate about building tools in Web3, APIs, and database en
 
 | Category | Tools |
 | --- | --- |
-| Languages | Java (17+), Python (3.12+), SQL, JavaScript |
 | Backend & Frameworks | Spring Boot, Spring Data JPA, FastAPI, RESTful APIs |
 | Databases & Cloud | MySQL, PostgreSQL, Supabase, DBML |
 | Testing, DevOps & Tools | Grafana k6, pytest, Git (Conventional Commits), GitHub Actions (CI/CD), Linux (WSL), Maven, uv, ruff, mypy |
 | Web3 & AI | Stellar / Soroban SDK, RaiSE 3.0, OpenRouter, Hermes LLMs |
+
+## Languages
+
+[![Java](https://img.shields.io/badge/Java-17%2B-blue)](https://dev.java)
+[![Python](https://img.shields.io/badge/Python-3.12%2B-blue)](https://www.python.org)
+[![SQL](https://img.shields.io/badge/SQL-Standard-green)](https://www.sqltutorial.org)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-orange)](https://developer.mozilla.org)
 
 ## Contact
 
